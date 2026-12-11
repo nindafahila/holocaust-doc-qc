@@ -49,7 +49,7 @@ Narator = sejarawan pria dewasa muda, rambut gelap acak / tousled, wajah dan pro
 **Identitas:** 00:08,708–00:16,125 · frame 209–386 (178 frame) · durasi 7,417 dtk · Beat 4–5 (BUKTI).
 **VO (JANGAN diregenerate):**
 - "Angka itu beredar di mana-mana — di buku, di video, di percakapan." (8,74–13,38 dtk; jeda 13,47–14,10)
-- "Tapi dari mana angka itu berasal?" (13,90–16,08 dtk; jeda 16,05–16,74)
+- "Tapi dari mana angka itu berasal?" (14,10–16,08 dtk; jeda 16,05–16,74)
 - Batas frame 387 = 16,125 dtk; kata "berasal?" selesai 16,08 dtk — margin 0,045 dtk.
 
 **Komposisi & framing:** Close-up meja arsip, sudut sedikit tinggi. SATU dokumen tua di pusat komposisi. Overlay "10.000" deterministik pascaproduksi (stabil, tetap terbaca selama halaman dibalik — TIDAK ikut terlipat/melengkung/terbalik bersama halaman). Sebagian lengan + SATU tangan narator masuk dari bawah frame. Wajah tidak terlihat.
@@ -100,14 +100,14 @@ Narator = sejarawan pria dewasa muda, rambut gelap acak / tousled, wajah dan pro
 
 **Spesifikasi Final Cinematic Image (apa yang harus diperbaiki dari gambar konsep):**
 1. Perkamen TETAP KOSONG di Final Cinematic Image — tanpa nama kota, tanpa label, tanpa garis batas, tanpa rute, tanpa marker, tanpa simbol, tanpa fitur geografis apa pun. Yang tampak hanya tekstur kertas tua, noda, dan tepi usang.
-2. **Artwork peta deterministik tetap dibutuhkan untuk versi final** — bila ada isi peta, ia HANYA dibuat sebagai artwork deterministik terpisah dan dipasang di pascaproduksi (overlay). Generator TIDAK BOLEH mengarang isi peta. Sampai artwork itu ada, Final Cinematic Image memakai perkamen kosong seperti konsep.
+2. **Artwork peta deterministik tetap dibutuhkan untuk versi final** — bila ada isi peta, ia HANYA dibuat sebagai artwork deterministik terpisah dan dipasang di pascaproduksi (overlay). Generator TIDAK BOLEH mengarang isi peta. Sampai artwork itu ada, Final Cinematic Image memakai perkamen kosong seperti konsep. Saat dipasang, artwork harus mengikuti bidang perkamen melalui planar tracking agar tetap menempel pada permukaan, bukan sebagai overlay datar di layar.
 3. Tangan tetap di tepi peta, hampir diam, TIDAK menunjuk lokasi tertentu — posisi lokasi final belum ditetapkan di artwork peta deterministik.
 4. Top-down datar, lampu kiri atas, lilin kanan, tumpukan buku kiri-kanan — dipertahankan dari konsep.
 5. TIDAK ada teks apa pun di dalam gambar.
 
 **Prompt Final Cinematic Image (bahasa Inggris — lengkap):**
 
-> Top-down shot of a large blank aged parchment map sheet lying perfectly flat on a dark wooden archive desk, filling most of the frame, warm brass desk lamp glow from the top-left corner, a lit candle in a brass holder at the right edge, stacks of old leather books at the left and right edges, dark bookshelves blurred in the background, sepia desaturated palette, 2D anime semi-realistic style. One hand and one forearm in a brown suit jacket sleeve with cream shirt cuff rest almost motionless at the bottom edge of the parchment. The parchment is completely blank — no city names, no labels, no borders, no routes, no markers, no symbols, no geographical features of any kind; only aged paper texture, stains and worn edges. NO TEXT, no captions, no numbers, no logos, no watermarks. The map surface is flat and undistorted. CHARACTER LOCK: the hand belongs to the narrator from the supplied character reference — same brown suit, same cream shirt cuff, same skin tone, same hand proportions; do not redesign. ENVIRONMENT LOCK: same archive room as scene sheet B01 v2 — wooden desk, brass lamp left, candle right, dark bookshelves behind; keep lighting, palette and atmosphere identical. Prompt order for video: (1) this visual description, (2) VISIBLE-BODY-PARTS ONLY, (3) MAP INSERT SHOT — HANDS ONLY, (4) Section 6 Movement Restrictions, (5) slow controlled tracking camera without perspective distortion. NOTE: deterministic map artwork, if any, is added later in post-production only — the generated image must stay blank.
+> Top-down shot of a large blank aged parchment map sheet lying perfectly flat on a dark wooden archive desk, filling most of the frame, warm brass desk lamp glow from the top-left corner, a lit candle in a brass holder at the right edge, stacks of old leather books at the left and right edges, sepia desaturated palette, 2D anime semi-realistic style. One hand and one forearm in a brown suit jacket sleeve with cream shirt cuff rest almost motionless at the bottom edge of the parchment. The parchment is completely blank — no city names, no labels, no borders, no routes, no markers, no symbols, no geographical features of any kind; only aged paper texture, stains and worn edges. NO TEXT, no captions, no numbers, no logos, no watermarks. The map surface is flat and undistorted. CHARACTER LOCK: the hand belongs to the narrator from the supplied character reference — same brown suit, same cream shirt cuff, same skin tone, same hand proportions; do not redesign. ENVIRONMENT LOCK: same archive room as scene sheet B01 v2 — wooden desk, brass lamp left, candle right, dark bookshelves behind; keep lighting, palette and atmosphere identical. Prompt order for video: (1) this visual description, (2) VISIBLE-BODY-PARTS ONLY, (3) MAP INSERT SHOT — HANDS ONLY, (4) Section 6 Movement Restrictions, (5) slow controlled tracking camera without perspective distortion. NOTE: deterministic map artwork, if any, is added later in post-production only — the generated image must stay blank.
 
 **SFX + audio notes:** ambience ruang arsip + gesekan kertas sangat ringan + nada rendah naik pelan. TANPA bunyi halaman dibalik (tidak ada halaman yang dibalik di klip ini). VO beat 6–7 di atas; klip dibuat bisu, audio dipasang saat assembly (aturan audio 11 Des).
 
@@ -126,7 +126,7 @@ Narator = sejarawan pria dewasa muda, rambut gelap acak / tousled, wajah dan pro
 **Identitas:** 00:30,542–00:39,00 · frame 733–935 (203 frame) · durasi 8,458 dtk · Beat 8–9 (KESIMPULAN + TRANSISI).
 **VO (JANGAN diregenerate):**
 - "Malam ini, kita tidak akan menebak." (31,20–33,42 dtk; jeda 33,52–34,02)
-- "Kita akan memeriksa buktinya — dokumen demi dokumen, nama demi nama." (33,86–38,74 dtk; jeda 37,28–37,59 setelah "dokumen,")
+- "Kita akan memeriksa buktinya — dokumen demi dokumen, nama demi nama." (34,02–38,74 dtk; jeda 37,28–37,59 setelah "dokumen,")
 - VO berakhir 38,98 dtk; video 936 frame berakhir 39,00 dtk — tail hening ~0,02 dtk.
 
 **Komposisi & framing:** Medium-wide side angle; narator di SISI KIRI meja, tiga-perempat samping; peta terbuka di meja, dokumen dekatnya; rak / lampu / lilin konsisten; tanpa karakter lain. Verdict QC v3 ChatGPT atas konsep & gerakan klip ini: **PASS**.
@@ -160,6 +160,12 @@ Narator = sejarawan pria dewasa muda, rambut gelap acak / tousled, wajah dan pro
 - [ ] Mata narator TERBUKA di pose akhir (frame akhir)?
 
 ---
+
+## Koreksi v3 (dari QC Visual Design Sheet v1 — ChatGPT 11 Des ~11:08 WIB, verdict REVISE MINOR)
+
+1. **Awal frasa beat 5 dikoreksi 13,90 → 14,10 dtk; awal frasa beat 9 dikoreksi 33,86 → 34,02 dtk.** Diverifikasi dari audio aktual: silencedetect −40 dB dan −50 dB sepakat jeda berakhir 14,10 dtk (K02) dan 34,02 dtk (K04); timestamp kata faster-whisper untuk kata pertama setelah jeda ("Tapi", "Kita") terbukti ~0,15–0,2 dtk lebih awal dari onset suara sebenarnya. Jeda kini berakhir tepat saat frasa berikutnya dimulai — tidak ada lagi tumpang tindih. Gesture & Movement Sheet v4 yang sudah LOCKED TIDAK diubah (sesuai instruksi QC). Batas frame dan durasi klip TIDAK berubah.
+2. Frasa "dark bookshelves blurred in the background" dihapus dari prompt Final Cinematic Image K03 (saran QC — mengurangi risiko generator menciptakan perspektif yang tidak sesuai untuk komposisi top-down).
+3. Artwork peta deterministik dipasang via planar tracking (catatan QC untuk pascaproduksi K03).
 
 ## Urutan kerja setelah sheet ini LOCK
 
